@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebSearch",
+      "WebFetch(domain:ai.google.dev)",
+      "Bash(pip install:*)",
+      "WebFetch(domain:pypi.org)",
+      "Bash(python main.py:*)",
+      "Bash(awk:*)"
+    ]
+  },
+  "outputStyle": "Explanatory"
+}
